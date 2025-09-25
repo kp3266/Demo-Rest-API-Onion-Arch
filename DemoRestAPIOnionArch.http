@@ -1,0 +1,6 @@
+@DemoRestAPIOnionArch_HostAddress = http://localhost:5135
+
+GET {{DemoRestAPIOnionArch_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

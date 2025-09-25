@@ -1,0 +1,17 @@
+C:\Users\kbpat\OneDrive\Desktop\Baps\DotNet_Projects\DemoRestAPIOnionArch\serviceLayer\bin\Debug\net8.0\serviceLayer.deps.json
+C:\Users\kbpat\OneDrive\Desktop\Baps\DotNet_Projects\DemoRestAPIOnionArch\serviceLayer\bin\Debug\net8.0\serviceLayer.dll
+C:\Users\kbpat\OneDrive\Desktop\Baps\DotNet_Projects\DemoRestAPIOnionArch\serviceLayer\bin\Debug\net8.0\serviceLayer.pdb
+C:\Users\kbpat\OneDrive\Desktop\Baps\DotNet_Projects\DemoRestAPIOnionArch\serviceLayer\bin\Debug\net8.0\DemoLayer.dll
+C:\Users\kbpat\OneDrive\Desktop\Baps\DotNet_Projects\DemoRestAPIOnionArch\serviceLayer\bin\Debug\net8.0\RepositoryLayer.dll
+C:\Users\kbpat\OneDrive\Desktop\Baps\DotNet_Projects\DemoRestAPIOnionArch\serviceLayer\bin\Debug\net8.0\RepositoryLayer.pdb
+C:\Users\kbpat\OneDrive\Desktop\Baps\DotNet_Projects\DemoRestAPIOnionArch\serviceLayer\bin\Debug\net8.0\DemoLayer.pdb
+C:\Users\kbpat\OneDrive\Desktop\Baps\DotNet_Projects\DemoRestAPIOnionArch\serviceLayer\obj\Debug\net8.0\serviceLayer.csproj.AssemblyReference.cache
+C:\Users\kbpat\OneDrive\Desktop\Baps\DotNet_Projects\DemoRestAPIOnionArch\serviceLayer\obj\Debug\net8.0\serviceLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kbpat\OneDrive\Desktop\Baps\DotNet_Projects\DemoRestAPIOnionArch\serviceLayer\obj\Debug\net8.0\serviceLayer.AssemblyInfoInputs.cache
+C:\Users\kbpat\OneDrive\Desktop\Baps\DotNet_Projects\DemoRestAPIOnionArch\serviceLayer\obj\Debug\net8.0\serviceLayer.AssemblyInfo.cs
+C:\Users\kbpat\OneDrive\Desktop\Baps\DotNet_Projects\DemoRestAPIOnionArch\serviceLayer\obj\Debug\net8.0\serviceLayer.csproj.CoreCompileInputs.cache
+C:\Users\kbpat\OneDrive\Desktop\Baps\DotNet_Projects\DemoRestAPIOnionArch\serviceLayer\obj\Debug\net8.0\serviceL.2D553764.Up2Date
+C:\Users\kbpat\OneDrive\Desktop\Baps\DotNet_Projects\DemoRestAPIOnionArch\serviceLayer\obj\Debug\net8.0\serviceLayer.dll
+C:\Users\kbpat\OneDrive\Desktop\Baps\DotNet_Projects\DemoRestAPIOnionArch\serviceLayer\obj\Debug\net8.0\refint\serviceLayer.dll
+C:\Users\kbpat\OneDrive\Desktop\Baps\DotNet_Projects\DemoRestAPIOnionArch\serviceLayer\obj\Debug\net8.0\serviceLayer.pdb
+C:\Users\kbpat\OneDrive\Desktop\Baps\DotNet_Projects\DemoRestAPIOnionArch\serviceLayer\obj\Debug\net8.0\ref\serviceLayer.dll
